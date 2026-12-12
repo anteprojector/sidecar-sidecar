@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "machine": "zack@stout",
+  "root": "/Users/zack/dev/sidecar",
+  "inbox": "sidecar-inbox/zack/59a1aa46b5aa",
+  "version": "2.1.2",
+  "status": "ok",
+  "updatedAt": "2026-12-12T20:07:31.890Z",
+  "lastSuccessAt": "2026-12-12T20:07:31.890Z",
+  "lastFailureAt": "2026-12-08T06:49:36.358Z",
+  "consecutiveFailures": 0
+}
