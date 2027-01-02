@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "machine": "eleven@Foxs-Mac-mini",
+  "root": "/Users/eleven/.t3/worktrees/sidecar/fix-fork-keep-original-d557a8df2a97be0b",
+  "inbox": "sidecar-inbox/eleven/449faf41f672",
+  "version": "2.1.3",
+  "status": "ok",
+  "updatedAt": "2027-01-02T06:54:07.712Z",
+  "lastSuccessAt": "2027-01-02T06:54:07.712Z",
+  "consecutiveFailures": 0
+}
